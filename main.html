@@ -1,16 +1,33 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verify Account</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <div class="container">
+    <h2 id="verification_heading">Verify Your Account</h2>
+    <p id="verification_subtext">
+      We emailed you the six digit code to cool_guy@email.com <br />
+      Enter the code below to confirm your email address.
+    </p>
 
+    <div class="code-container">
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-1" placeholder="0" required />
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-2" placeholder="0" required />
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-3" placeholder="0" required />
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-4" placeholder="0" required />
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-5" placeholder="0" required />
+      <input type="text" inputmode="numeric" maxlength="1" class="code" id="code-6" placeholder="0" required />
+    </div>
+
+    <small class="info">
+      This is design only. We didn't actually send you an email as we don't have your email, right?
+    </small>
+  </div>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
